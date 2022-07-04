@@ -1,5 +1,5 @@
 # Dynamic Programming
-## Dynamic Programming I - Knapsack Collection
+## Knapsack Collection
 ### 0-1 Knapsack
 
 [1049. Last Stone Weight II](https://github.com/hh-nsul/Leetcode-Album/blob/main/Dynamic%20Programming%20I%20-%20Knapsack%20Collection/0-1%20Knapsack/1049.%20Last%20Stone%20Weight%20II.md)
@@ -24,7 +24,7 @@
 
 [70. Climbing Stairs](https://github.com/hh-nsul/Leetcode-Album/blob/main/Dynamic%20Programming%20I%20-%20Knapsack%20Collection/Unbounded%20Knapsack/70.%20Climbing%20Stairs.md)
 
-## Dynamic Programming II - Subsequence Collection
+## Subsequence Collection
 
 [1035. Uncrossed Lines](https://github.com/hh-nsul/Leetcode-Album/blob/main/Dynamic%20Programming%20II%20-%20Subsequence%20Collection/1035.%C2%A0Uncrossed%20Lines.md)
 
