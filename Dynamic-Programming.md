@@ -1,4 +1,3 @@
-# Dynamic Programming
 ## Knapsack Collection
 ### 0-1 Knapsack
 
